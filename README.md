@@ -1,0 +1,2 @@
+# IoT_
+THIẾT KẾ VÀ XÂY DỰNG HỆ THỐNG IoT GIÁM SÁT MÔI TRƯỜNG KHÔNG KHÍ TRONG PHÒNG VÀ CẢNH BÁO BẤT THƯỜNG
